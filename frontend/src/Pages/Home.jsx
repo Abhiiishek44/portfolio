@@ -17,7 +17,7 @@ const projects = [
     icon: FiPenTool,
     description: 'A local-first whiteboard with an infinite canvas, drawing tools, nested boards, and PNG, SVG, and JSON exports. It also connects to AI clients through an MCP adapter.',
     tags: ['React', 'TypeScript', 'Konva', 'IndexedDB', 'MCP'],
-    links: [['Open whiteboard', 'https://board.ompharate.dev/']],
+    links: [['Open whiteboard', 'https://draw.abhishekkumbhar.dev']],
   },
 ];
 
